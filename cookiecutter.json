@@ -1,0 +1,35 @@
+{
+  "project_name": "My Project",
+  "project_brief": "A one-line description of the project",
+  "github_owner": "your-github-name",
+  "repo_name": "{{ cookiecutter.project_name | lower | replace(' ', '-') }}",
+  "repo_url": "https://github.com/{{ cookiecutter.github_owner }}/{{ cookiecutter.repo_name }}",
+  "author": "{{ cookiecutter.github_owner }}",
+  "year": "{% now 'utc', '%Y' %}",
+  "project_version": "1",
+  "default_branch": "master",
+  "source_dir": "src",
+  "logo": "",
+  "__storage_key": "{{ cookiecutter.repo_name | lower | replace('.', '-') | replace('_', '-') }}",
+  "__prompts__": {
+    "project_name": "Project name (the title of the site)",
+    "project_brief": "Description (under the name, and in the meta description)",
+    "github_owner": "GitHub user or organization",
+    "repo_name": "Repository name (the folder the files are written to)",
+    "repo_url": "Repository URL (the GitHub button in the header)",
+    "author": "Copyright holder (in the footer)",
+    "year": "Copyright year",
+    "project_version": "Version (next to the name)",
+    "default_branch": "Branch that publishes the site",
+    "source_dir": "Folder of the sources to document",
+    "logo": "Path to a PNG logo (empty: a placeholder)"
+  },
+  "_copy_without_render": [
+    ".dox/config/doxygen-awesome-css/*",
+    "*.png"
+  ],
+  "_jinja2_env_vars": {
+    "comment_start_string": "{##",
+    "comment_end_string": "##}"
+  }
+}
