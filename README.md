@@ -19,7 +19,7 @@ Install cookiecutter (`pip install cookiecutter`), then, from the folder that
 **contains** the repository:
 
 ```sh
-cookiecutter path/to/metafor.f/template --overwrite-if-exists
+cookiecutter path/to/template --overwrite-if-exists
 ```
 
 and give the repository's folder name as `repo_name`. The files are written in
